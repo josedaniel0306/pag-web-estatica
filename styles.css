@@ -1,0 +1,161 @@
+/* Definición de colores y tipografía global */
+:root {
+    --rm-blue: #001a4b;
+    --rm-gold: #febe10;
+    --white: #ffffff;
+    --gray: #f5f5f5;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--gray);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--white);
+    color: var(--rm-blue);
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 5px solid var(--rm-gold);
+}
+
+.profile-img {
+    width: 100px;
+    height: auto;
+}
+
+h1 {
+    margin: 10px 0 5px;
+    font-size: 2.5rem;
+}
+
+/* Secciones generales */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: var(--white);
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: var(--rm-blue);
+    border-bottom: 2px solid var(--rm-gold);
+    padding-bottom: 5px;
+}
+
+/* Listas */
+.list-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.column {
+    flex: 1;
+    min-width: 300px;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background-color: var(--rm-blue);
+    color: var(--white);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--rm-blue);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: var(--rm-blue);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: var(--rm-gold);
+    color: var(--rm-blue);
+}
+
+.hidden {
+    display: none;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--rm-blue);
+    color: var(--white);
+    margin-top: 40px;
+}
+
+.social-links a {
+    color: var(--rm-gold);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
